@@ -2,6 +2,14 @@
     "format":  1,
     "installer":  null,
     "addons":  {
-
+                   "ChatHelper":  {
+                                      "version":  "1.0.5",
+                                      "notes":  {
+                                                    "enUS":  "Chat quality-of-life tweaks, such as a window to select and copy the chat text",
+                                                    "esES":  "Mejoras del chat, como una ventana para seleccionar y copiar el texto del chat"
+                                                },
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ChatHelper-1.0.5/ChatHelper-1.0.5.zip",
+                                      "sha256":  "ab42dcd1485c1f55da27e4a62d4ae7d11ec380c91b1b598c889c17a68b3b644f"
+                                  }
                }
 }

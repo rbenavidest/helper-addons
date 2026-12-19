@@ -2,6 +2,33 @@
     "format":  1,
     "installer":  null,
     "addons":  {
+                   "AchievementHelper":  {
+                                             "version":  "3.18.1",
+                                             "notes":  {
+                                                           "enUS":  "Adds an Achievements tab to the Legacy Challenges window with custom achievements, organized as in Wrath of the Lich King: general, quests per zone, player vs. player, dungeons, raids, professions, reputation and world events",
+                                                           "esES":  "Añade una pestaña Logros a la ventana de Desafíos de legado con logros personalizados, organizados como en Wrath of the Lich King: general, misiones por zona, jugador contra jugador, mazmorras, bandas, profesiones, reputación y eventos del mundo"
+                                                       },
+                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-3.18.1/AchievementHelper-3.18.1.zip",
+                                             "sha256":  "3b88c92373f0b8541a1c6ea0ee1cd7e418917aa0a3848675284329e501d37471"
+                                         },
+                   "AuctionHelper":  {
+                                         "version":  "3.2.1",
+                                         "notes":  {
+                                                       "enUS":  "Auction house improvements: cut of the open auction house and profit over the vendor, vendor sell price of the item being sold, margin of each auction over the cheapest one or the vendor price in the Sell tab and dimming of bag items that cannot be auctioned",
+                                                       "esES":  "Mejoras de la casa de subastas: comisión de la casa de subastas abierta y beneficio sobre el vendedor, precio de venta al vendedor del objeto a subastar, margen de cada subasta sobre la más barata o sobre el precio de venta al vendedor en la pestaña Vender y oscurecido de los objetos de las bolsas que no se pueden subastar"
+                                                   },
+                                         "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AuctionHelper-3.2.1/AuctionHelper-3.2.1.zip",
+                                         "sha256":  "1e1d049085e585e7a9b462a2529d27efaf9698f8e810bbb1dbcb161c3c2b3ab4"
+                                     },
+                   "BookHelper":  {
+                                      "version":  "4.3.0",
+                                      "notes":  {
+                                                    "enUS":  "Lists the library books on the world map: the ones you have turned in, the ones you carry and the ones still to find",
+                                                    "esES":  "Lista los libros de biblioteca en el mapa del mundo: los que has entregado, los que llevas encima y los que te faltan por encontrar"
+                                                },
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/BookHelper-4.3.0/BookHelper-4.3.0.zip",
+                                      "sha256":  "52893bd1805af5ff45c42a1c70ed07ebbc0dcf2f1e0728839a581b1bed4baffc"
+                                  },
                    "ChatHelper":  {
                                       "version":  "1.0.5",
                                       "notes":  {
@@ -10,6 +37,123 @@
                                                 },
                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ChatHelper-1.0.5/ChatHelper-1.0.5.zip",
                                       "sha256":  "ab42dcd1485c1f55da27e4a62d4ae7d11ec380c91b1b598c889c17a68b3b644f"
-                                  }
+                                  },
+                   "ClassHelper":  {
+                                       "version":  "1.6.0",
+                                       "notes":  {
+                                                     "enUS":  "Class helpers: Shadow Word: Death icon with a proc glow on the nameplates and target frame of enemies it surely kills; shield glow over full health on health bars; Shadowform icon as the player portrait; Lightning Shield charges as orbs around the player portrait; weapon imbue icon as the player portrait",
+                                                     "esES":  "Ayudas de clase: icono de Palabra de las sombras: muerte con brillo en las placas y el marco de objetivo de los enemigos que mata seguro; brillo del escudo sobre la vida llena en las barras de vida; icono de forma de las sombras como retrato del jugador; cargas de Escudo de relámpagos como orbes alrededor del retrato del jugador; icono del encantamiento de arma como retrato del jugador"
+                                                 },
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ClassHelper-1.6.0/ClassHelper-1.6.0.zip",
+                                       "sha256":  "376b4283f61301a9f135a1eea96bceeacd9e29a128204b7a1d79101394f2ab75"
+                                   },
+                   "DisenchantHelper":  {
+                                            "version":  "2.0.8",
+                                            "notes":  {
+                                                          "enUS":  "Shows which materials disenchanting gives and their chance in the tooltip and the crafting window, dims items that cannot be disenchanted and loots the materials automatically",
+                                                          "esES":  "Muestra qué materiales y con qué probabilidad salen al desencantar en el tooltip y en la ventana de fabricación, atenúa los objetos no desencantables y recoge los materiales automáticamente"
+                                                      },
+                                            "url":  "https://github.com/rbenavidest/helper-addons/releases/download/DisenchantHelper-2.0.8/DisenchantHelper-2.0.8.zip",
+                                            "sha256":  "9f602ee70755545ee78a4e600447ece55e5afb12b48738966c88dbb5dec6c745"
+                                        },
+                   "ErrorHelper":  {
+                                       "version":  "1.1.2",
+                                       "notes":  {
+                                                     "enUS":  "Error handling helpers: Lua error window and taint log level",
+                                                     "esES":  "Ayudas para el control de errores: ventana de errores de Lua y nivel del registro de taint"
+                                                 },
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ErrorHelper-1.1.2/ErrorHelper-1.1.2.zip",
+                                       "sha256":  "fd9f0b62d05a45168d4a3a3d5aba1e25d793b9e1783b71545ec043c5a39a0d3a"
+                                   },
+                   "GameHelper":  {
+                                      "version":  "1.1.1",
+                                      "notes":  {
+                                                    "enUS":  "General game helpers: sparkle effect on quest loot objects and five-second rule mana regeneration spark",
+                                                    "esES":  "Ayudas generales para el juego: destello en los objetos de misión y chispa de la regla de los 5 segundos en la barra de maná"
+                                                },
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/GameHelper-1.1.1/GameHelper-1.1.1.zip",
+                                      "sha256":  "7ee67434e769cb2dcba98a4212e6cf072eccc56daad52563a160615fd408d98c"
+                                  },
+                   "InterfaceHelper":  {
+                                           "version":  "1.6.0",
+                                           "notes":  {
+                                                         "enUS":  "Small tweaks to the default interface, such as replacing the shop button with a Social button, icons on quest log headers, an Arathi Basin victory estimate, group finder searches in other languages and the item level in item tooltips",
+                                                         "esES":  "Pequeños ajustes de la interfaz, como cambiar el botón de la tienda por uno Social, iconos en las secciones del registro de misiones, una estimación de victoria en la Cuenca de Arathi, búsquedas de grupo en otros idiomas y el nivel de objeto en el tooltip de los objetos"
+                                                     },
+                                           "url":  "https://github.com/rbenavidest/helper-addons/releases/download/InterfaceHelper-1.6.0/InterfaceHelper-1.6.0.zip",
+                                           "sha256":  "60b550176114667034ff9578e25991e0f95623ce50991bbec12a2d04bdf8b521"
+                                       },
+                   "LootHelper":  {
+                                      "version":  "1.0.4",
+                                      "notes":  {
+                                                    "enUS":  "Group loot helpers: a list of every player\u0027s roll on each item, with the native loot roll look",
+                                                    "esES":  "Ayudas para el botín en grupo: listado de la tirada de cada jugador en cada objeto, con el aspecto nativo de las tiradas"
+                                                },
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/LootHelper-1.0.4/LootHelper-1.0.4.zip",
+                                      "sha256":  "4bb8c7f1c96c607984ad5c47c0ff60259ea0784e9988d3d6541981ef6d566ef3"
+                                  },
+                   "MailHelper":  {
+                                      "version":  "1.0.2",
+                                      "notes":  {
+                                                    "enUS":  "Mailbox improvements: dimming of bag items that cannot be mailed while the Send Mail tab is open",
+                                                    "esES":  "Mejoras del buzón: oscurecido de los objetos de las bolsas que no se pueden enviar con la pestaña Enviar correo abierta"
+                                                },
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/MailHelper-1.0.2/MailHelper-1.0.2.zip",
+                                      "sha256":  "bd985d26b245dc8e67ed62d8ec434b47bbe8b5c18b4370abb98992f672beb5eb"
+                                  },
+                   "ProfessionHelper":  {
+                                            "version":  "1.2.12",
+                                            "notes":  {
+                                                          "enUS":  "Profession helpers, such as marking in red the recipes in your bags that are not for your professions",
+                                                          "esES":  "Ayudas para las profesiones, como marcar en rojo las recetas de tus bolsas que no son de tus profesiones"
+                                                      },
+                                            "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ProfessionHelper-1.2.12/ProfessionHelper-1.2.12.zip",
+                                            "sha256":  "54ac173eb5796ccc5a4ca3ebbba8f3d9835ac6fc5acf129cdd6174dfe7885d6e"
+                                        },
+                   "RareHelper":  {
+                                      "version":  "5.1.2",
+                                      "notes":  {
+                                                    "enUS":  "Tracks the rare creatures of each zone on the world map and warns you when one is nearby",
+                                                    "esES":  "Lleva el seguimiento de las criaturas raras de cada zona en el mapa del mundo y avisa cuando hay una cerca"
+                                                },
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/RareHelper-5.1.2/RareHelper-5.1.2.zip",
+                                      "sha256":  "eed407dbff52df76683b040b496079964f4b48d125d83ff89ce0b5bfdbabc53b"
+                                  },
+                   "ResourceHelper":  {
+                                          "version":  "2.0.0",
+                                          "notes":  {
+                                                        "enUS":  "Browser of every icon, atlas, texture and sound in the game, searchable by name",
+                                                        "esES":  "Explorador de todos los iconos, atlas, texturas y sonidos del juego, con búsqueda por nombre"
+                                                    },
+                                          "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ResourceHelper-2.0.0/ResourceHelper-2.0.0.zip",
+                                          "sha256":  "c4606c1a72a99eff01e60f6a17bc68cd065f137430a8dc6decce5524f032b523"
+                                      },
+                   "StatsHelper":  {
+                                       "version":  "1.0.4",
+                                       "notes":  {
+                                                     "enUS":  "Attributes section of the character window with all of your character\u0027s stats and their details",
+                                                     "esES":  "Sección Atributos de la ventana de personaje con todas las estadísticas del personaje y su detalle"
+                                                 },
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-1.0.4/StatsHelper-1.0.4.zip",
+                                       "sha256":  "f2d9e967c5733b99390b1476a7a026f8529db873e093e1857c5cf74aeff6bf3f"
+                                   },
+                   "TransmogHelper":  {
+                                          "version":  "2.0.5",
+                                          "notes":  {
+                                                        "enUS":  "Marks the icons of items whose appearance you have not collected and announces new appearances",
+                                                        "esES":  "Marca los iconos de los objetos cuya apariencia no has conseguido y avisa de las apariencias nuevas"
+                                                    },
+                                          "url":  "https://github.com/rbenavidest/helper-addons/releases/download/TransmogHelper-2.0.5/TransmogHelper-2.0.5.zip",
+                                          "sha256":  "344dd4491f37bae09669d5a2f180ce4b114cf35239beea88c731313ad9300c45"
+                                      },
+                   "VendorHelper":  {
+                                        "version":  "2.1.6",
+                                        "notes":  {
+                                                      "enUS":  "Always shows the junk icon on bag items, and at merchants dims unsellable items, sells junk and repairs automatically, and shows the unit sell price of stacks",
+                                                      "esES":  "Muestra siempre el icono de chatarra en las bolsas, y en los vendedores oscurece los objetos que no se pueden vender, vende la chatarra y repara automáticamente, y muestra el precio de venta por unidad de las pilas"
+                                                  },
+                                        "url":  "https://github.com/rbenavidest/helper-addons/releases/download/VendorHelper-2.1.6/VendorHelper-2.1.6.zip",
+                                        "sha256":  "570c26ed2d79347a090e1d01e73f0559b3c6e296076c9bb49ec499d396863ce2"
+                                    }
                }
 }

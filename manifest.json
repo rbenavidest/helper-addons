@@ -85,13 +85,13 @@
                                       "sha256":  "7ee67434e769cb2dcba98a4212e6cf072eccc56daad52563a160615fd408d98c"
                                   },
                    "InterfaceHelper":  {
-                                           "version":  "1.6.0",
+                                           "version":  "2.0.0",
                                            "notes":  {
-                                                         "enUS":  "Small tweaks to the default interface, such as replacing the shop button with a Social button, icons on quest log headers, an Arathi Basin victory estimate, group finder searches in other languages and the item level in item tooltips",
-                                                         "esES":  "Pequeños ajustes de la interfaz, como cambiar el botón de la tienda por uno Social, iconos en las secciones del registro de misiones, una estimación de victoria en la Cuenca de Arathi, búsquedas de grupo en otros idiomas y el nivel de objeto en el tooltip de los objetos"
+                                                         "enUS":  "Small tweaks to the default interface, such as replacing the shop button with a Social button, icons on quest log headers, an Arathi Basin victory estimate and the item level in item tooltips",
+                                                         "esES":  "Pequeños ajustes de la interfaz, como cambiar el botón de la tienda por uno Social, iconos en las secciones del registro de misiones, una estimación de victoria en la Cuenca de Arathi y el nivel de objeto en el tooltip de los objetos"
                                                      },
-                                           "url":  "https://github.com/rbenavidest/helper-addons/releases/download/InterfaceHelper-1.6.0/InterfaceHelper-1.6.0.zip",
-                                           "sha256":  "60b550176114667034ff9578e25991e0f95623ce50991bbec12a2d04bdf8b521"
+                                           "url":  "https://github.com/rbenavidest/helper-addons/releases/download/InterfaceHelper-2.0.0/InterfaceHelper-2.0.0.zip",
+                                           "sha256":  "13d8a43b357bdf75e9c2177dfc4e10a8bdb133f96ca11a1990644e75738ad6d4"
                                        },
                    "LootHelper":  {
                                       "version":  "1.0.4",

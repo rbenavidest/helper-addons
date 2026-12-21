@@ -13,13 +13,13 @@
                   },
     "addons":  {
                    "AchievementHelper":  {
-                                             "version":  "3.19.0",
+                                             "version":  "3.20.0",
                                              "notes":  {
                                                            "enUS":  "Adds an Achievements tab to the Legacy Challenges window with custom achievements, organized as in Wrath of the Lich King: general, quests per zone, player vs. player, dungeons, raids, professions, reputation and world events",
                                                            "esES":  "Añade una pestaña Logros a la ventana de Desafíos de legado con logros personalizados, organizados como en Wrath of the Lich King: general, misiones por zona, jugador contra jugador, mazmorras, bandas, profesiones, reputación y eventos del mundo"
                                                        },
-                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-3.19.0/AchievementHelper-3.19.0.zip",
-                                             "sha256":  "bcc92012ffc47a872eff3a0758e8b868a761b73acaf722236b0e24485d7b57f7"
+                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-3.20.0/AchievementHelper-3.20.0.zip",
+                                             "sha256":  "91c9cbdb36e0036f6c5252d387dbb972232cfd4249d946231d27a3a8eeecbcf6"
                                          },
                    "AuctionHelper":  {
                                          "version":  "3.2.1",

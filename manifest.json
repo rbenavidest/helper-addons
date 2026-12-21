@@ -1,14 +1,14 @@
 {
     "format":  1,
     "installer":  {
-                      "version":  "2.1.1",
+                      "version":  "2.1.2",
                       "windows":  {
-                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/installer-2.1.1/helper-installer.exe",
-                                      "sha256":  "7d785c576eb8dab1e68e413d3ef8832772116d075eb0fb1e2a76f43105110b86"
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/installer-2.1.2/helper-installer.exe",
+                                      "sha256":  "35fbc3fd50691e649610ece7962f709389838df716e0f5f74d1656a124fd0b9b"
                                   },
                       "linux":  {
-                                    "url":  "https://github.com/rbenavidest/helper-addons/releases/download/installer-2.1.1/helper-installer",
-                                    "sha256":  "1ecc325bfadc1a4202e5dc5c65427bd1ac953fa5a5b09f39fd3665300ba37fc3"
+                                    "url":  "https://github.com/rbenavidest/helper-addons/releases/download/installer-2.1.2/helper-installer",
+                                    "sha256":  "18b288497650e82311aae0803bbdb7a338023554dca909a8a3bdf708c957043a"
                                 }
                   },
     "addons":  {

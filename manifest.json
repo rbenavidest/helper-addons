@@ -130,13 +130,13 @@
                                       "sha256":  "eed407dbff52df76683b040b496079964f4b48d125d83ff89ce0b5bfdbabc53b"
                                   },
                    "ResourceHelper":  {
-                                          "version":  "2.0.0",
+                                          "version":  "2.1.0",
                                           "notes":  {
                                                         "enUS":  "Browser of every icon, atlas, texture and sound in the game, searchable by name",
                                                         "esES":  "Explorador de todos los iconos, atlas, texturas y sonidos del juego, con búsqueda por nombre"
                                                     },
-                                          "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ResourceHelper-2.0.0/ResourceHelper-2.0.0.zip",
-                                          "sha256":  "c4606c1a72a99eff01e60f6a17bc68cd065f137430a8dc6decce5524f032b523"
+                                          "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ResourceHelper-2.1.0/ResourceHelper-2.1.0.zip",
+                                          "sha256":  "936a11c256e2b85b1ddcc6e4d3bc02079d2909aed73b592575e07d45dbd600e1"
                                       },
                    "StatsHelper":  {
                                        "version":  "1.0.4",

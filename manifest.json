@@ -40,13 +40,13 @@
                                       "sha256":  "52893bd1805af5ff45c42a1c70ed07ebbc0dcf2f1e0728839a581b1bed4baffc"
                                   },
                    "ChatHelper":  {
-                                      "version":  "1.0.5",
+                                      "version":  "1.1.0",
                                       "notes":  {
                                                     "enUS":  "Chat quality-of-life tweaks, such as a window to select and copy the chat text",
                                                     "esES":  "Mejoras del chat, como una ventana para seleccionar y copiar el texto del chat"
                                                 },
-                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ChatHelper-1.0.5/ChatHelper-1.0.5.zip",
-                                      "sha256":  "ab42dcd1485c1f55da27e4a62d4ae7d11ec380c91b1b598c889c17a68b3b644f"
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ChatHelper-1.1.0/ChatHelper-1.1.0.zip",
+                                      "sha256":  "b985bbfd6f0a8f5e12f7620d940a676c2920b3c8cbdff2a338008d7da5abeba8"
                                   },
                    "ClassHelper":  {
                                        "version":  "1.6.0",

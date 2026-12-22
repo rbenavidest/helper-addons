@@ -39,6 +39,15 @@
                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/BookHelper-4.4.0/BookHelper-4.4.0.zip",
                                       "sha256":  "0ddfc18d9c0c0d6f8d2a0a694107c7b4174dba49bb843c2de7663c0487720390"
                                   },
+                   "CharacterHelper":  {
+                                           "version":  "2.0.0",
+                                           "notes":  {
+                                                         "enUS":  "Attributes section of the character window with all of your character\u0027s stats and their details",
+                                                         "esES":  "Sección Atributos de la ventana de personaje con todas las estadísticas del personaje y su detalle"
+                                                     },
+                                           "url":  "https://github.com/rbenavidest/helper-addons/releases/download/CharacterHelper-2.0.0/CharacterHelper-2.0.0.zip",
+                                           "sha256":  "53f2b9dfe75a15023c396bba4eaa831cdc80519152b45c77dd3ee03b2edfda3b"
+                                       },
                    "ChatHelper":  {
                                       "version":  "1.1.0",
                                       "notes":  {

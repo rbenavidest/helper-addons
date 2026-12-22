@@ -31,13 +31,13 @@
                                          "sha256":  "1e1d049085e585e7a9b462a2529d27efaf9698f8e810bbb1dbcb161c3c2b3ab4"
                                      },
                    "BookHelper":  {
-                                      "version":  "4.3.0",
+                                      "version":  "4.4.0",
                                       "notes":  {
                                                     "enUS":  "Lists the library books on the world map: the ones you have turned in, the ones you carry and the ones still to find",
                                                     "esES":  "Lista los libros de biblioteca en el mapa del mundo: los que has entregado, los que llevas encima y los que te faltan por encontrar"
                                                 },
-                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/BookHelper-4.3.0/BookHelper-4.3.0.zip",
-                                      "sha256":  "52893bd1805af5ff45c42a1c70ed07ebbc0dcf2f1e0728839a581b1bed4baffc"
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/BookHelper-4.4.0/BookHelper-4.4.0.zip",
+                                      "sha256":  "0ddfc18d9c0c0d6f8d2a0a694107c7b4174dba49bb843c2de7663c0487720390"
                                   },
                    "ChatHelper":  {
                                       "version":  "1.1.0",

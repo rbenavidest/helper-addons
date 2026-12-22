@@ -13,13 +13,16 @@
                   },
     "addons":  {
                    "AchievementHelper":  {
-                                             "version":  "3.23.1",
+                                             "version":  "4.0.0",
                                              "notes":  {
                                                            "enUS":  "Adds an Achievements tab to the Legacy Challenges window with custom achievements, organized as in Wrath of the Lich King: general, quests per zone, player vs. player, dungeons, raids, professions, reputation and world events",
                                                            "esES":  "Añade una pestaña Logros a la ventana de Desafíos de legado con logros personalizados, organizados como en Wrath of the Lich King: general, misiones por zona, jugador contra jugador, mazmorras, bandas, profesiones, reputación y eventos del mundo"
                                                        },
-                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-3.23.1/AchievementHelper-3.23.1.zip",
-                                             "sha256":  "6b9dcb4f17ea5e79b45fc7096809a285cdecb66faa8e9933f72a724d4026f488"
+                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-4.0.0/AchievementHelper-4.0.0.zip",
+                                             "sha256":  "8f39c62690d37d1c306fab7336611e52b37a9541952fd5531b2d4941ff4e81dc",
+                                             "dependencies":  [
+                                                                  "StatsHelper"
+                                                              ]
                                          },
                    "AuctionHelper":  {
                                          "version":  "3.2.1",
@@ -130,13 +133,16 @@
                                             "sha256":  "700dc44bb732912b9bfccd5adc4aa1610f4db7ffb831edbd7d39f4d2c958f962"
                                         },
                    "RareHelper":  {
-                                      "version":  "5.1.2",
+                                      "version":  "6.0.0",
                                       "notes":  {
                                                     "enUS":  "Tracks the rare creatures of each zone on the world map and warns you when one is nearby",
                                                     "esES":  "Lleva el seguimiento de las criaturas raras de cada zona en el mapa del mundo y avisa cuando hay una cerca"
                                                 },
-                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/RareHelper-5.1.2/RareHelper-5.1.2.zip",
-                                      "sha256":  "eed407dbff52df76683b040b496079964f4b48d125d83ff89ce0b5bfdbabc53b"
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/RareHelper-6.0.0/RareHelper-6.0.0.zip",
+                                      "sha256":  "45a90423eaed90c4cfcc5aed97055d9c7923d3a2ad7172f6e220f78040c2fded",
+                                      "dependencies":  [
+                                                           "StatsHelper"
+                                                       ]
                                   },
                    "ResourceHelper":  {
                                           "version":  "2.1.0",

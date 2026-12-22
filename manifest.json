@@ -148,13 +148,13 @@
                                           "sha256":  "936a11c256e2b85b1ddcc6e4d3bc02079d2909aed73b592575e07d45dbd600e1"
                                       },
                    "StatsHelper":  {
-                                       "version":  "1.0.4",
+                                       "version":  "2.0.0",
                                        "notes":  {
-                                                     "enUS":  "Attributes section of the character window with all of your character\u0027s stats and their details",
-                                                     "esES":  "Sección Atributos de la ventana de personaje con todas las estadísticas del personaje y su detalle"
+                                                     "enUS":  "Statistics tab in the Legacy window with the game\u0027s statistics and many more recorded by the addon",
+                                                     "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
                                                  },
-                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-1.0.4/StatsHelper-1.0.4.zip",
-                                       "sha256":  "f2d9e967c5733b99390b1476a7a026f8529db873e093e1857c5cf74aeff6bf3f"
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.0.0/StatsHelper-2.0.0.zip",
+                                       "sha256":  "04dd7f67e64dbcdb19f38f2f454b2ee2796836bec284c7080597f7e23b16399f"
                                    },
                    "TransmogHelper":  {
                                           "version":  "2.0.5",

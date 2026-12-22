@@ -112,13 +112,13 @@
                                       "sha256":  "bd985d26b245dc8e67ed62d8ec434b47bbe8b5c18b4370abb98992f672beb5eb"
                                   },
                    "ProfessionHelper":  {
-                                            "version":  "1.3.1",
+                                            "version":  "1.4.0",
                                             "notes":  {
-                                                          "enUS":  "Profession helpers, such as marking in red the recipes in your bags that are not for your professions",
-                                                          "esES":  "Ayudas para las profesiones, como marcar en rojo las recetas de tus bolsas que no son de tus profesiones"
+                                                          "enUS":  "Profession helpers, such as marking in red the recipes in your bags that are not for your professions and graying out the ones you already know",
+                                                          "esES":  "Ayudas para las profesiones, como marcar en rojo las recetas de tus bolsas que no son de tus profesiones y poner en gris las que ya conoces"
                                                       },
-                                            "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ProfessionHelper-1.3.1/ProfessionHelper-1.3.1.zip",
-                                            "sha256":  "6f52251e6769f2fe914b145eb9a8d0c47f171ec2d08c733f8a0b7bb68ced0e39"
+                                            "url":  "https://github.com/rbenavidest/helper-addons/releases/download/ProfessionHelper-1.4.0/ProfessionHelper-1.4.0.zip",
+                                            "sha256":  "700dc44bb732912b9bfccd5adc4aa1610f4db7ffb831edbd7d39f4d2c958f962"
                                         },
                    "RareHelper":  {
                                       "version":  "5.1.2",

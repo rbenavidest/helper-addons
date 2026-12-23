@@ -50,6 +50,13 @@ Drive. Tú inicias sesión con tu cuenta de Google, y los datos van directamente
 de tu equipo a la carpeta «Helper Synchronizer» de tu Drive, donde puedes verlos
 y descargarlos. El programa solo puede abrir los archivos que él mismo crea.
 
-Aún no está publicado.
+Descárgalo en las [releases del sincronizador](https://github.com/rbenavidest/helper-addons/releases?q=synchronizer),
+en el apartado «Assets» de la más reciente:
+
+- **Windows**: `helper-synchronizer.exe`
+- **Linux / Steam Deck** (modo escritorio): `helper-synchronizer`
+
+Úsalo con el juego cerrado: después de jugar en un equipo y antes de jugar en
+otro, con la misma cuenta de Google en los dos.
 
 [Política de privacidad / Privacy policy](PRIVACY.md)

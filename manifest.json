@@ -11,6 +11,17 @@
                                     "sha256":  "9ca3e9cd2d6bce074f666e6cfe547b21b922781387e00dd4baea2358d7feb0c6"
                                 }
                   },
+    "synchronizer":  {
+                         "version":  "1.1.0",
+                         "windows":  {
+                                         "url":  "https://github.com/rbenavidest/helper-addons/releases/download/synchronizer-1.1.0/helper-synchronizer.exe",
+                                         "sha256":  "addbdbd62af2845f12da29c0c82745969be8eccca4d5b4499af460df95957916"
+                                     },
+                         "linux":  {
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/synchronizer-1.1.0/helper-synchronizer",
+                                       "sha256":  "f60d2fb2b3a413c07b60abde595b9eb4c30b997ff40898b4fce3ce250da00d24"
+                                   }
+                     },
     "addons":  {
                    "AchievementHelper":  {
                                              "version":  "4.0.1",

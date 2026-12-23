@@ -12,14 +12,14 @@
                                 }
                   },
     "synchronizer":  {
-                         "version":  "2.0.0",
+                         "version":  "2.1.0",
                          "windows":  {
-                                         "url":  "https://github.com/rbenavidest/helper-addons/releases/download/synchronizer-2.0.0/helper-synchronizer.exe",
-                                         "sha256":  "7762c27c62177037d4f4e19fdb51262cbb2e7a8b68240d6ff23d8d8d6fdda7e8"
+                                         "url":  "https://github.com/rbenavidest/helper-addons/releases/download/synchronizer-2.1.0/helper-synchronizer.exe",
+                                         "sha256":  "23cc86f5294a4877d9ec5c59a94ef29d7883be0bac597d701f308bd1b3ec1c72"
                                      },
                          "linux":  {
-                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/synchronizer-2.0.0/helper-synchronizer",
-                                       "sha256":  "14c73709062400c978ac4f9ad46a276a69ad4bf09fdf080cf463f3579e42f770"
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/synchronizer-2.1.0/helper-synchronizer",
+                                       "sha256":  "d9a22fedd53fd6dc85f7b4e0a5895ed472f8509edf96895a197c66706b1786b9"
                                    }
                      },
     "addons":  {

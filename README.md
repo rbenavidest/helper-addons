@@ -41,3 +41,15 @@ que tengan una versión nueva ya salen marcados para actualizarse.
 - Si hay una versión nueva del instalador, te pedirá actualizarse antes de
   seguir; se actualiza solo y se vuelve a abrir.
 - Necesita conexión a Internet para ver la lista de addons.
+
+## Helper Synchronizer
+
+Programa para Windows y Linux (Steam Deck) que lleva los ajustes y el progreso
+guardado de los addons Helper de un equipo a otro, a través de tu propio Google
+Drive. Tú inicias sesión con tu cuenta de Google, y los datos van directamente
+de tu equipo a la carpeta «Helper Synchronizer» de tu Drive, donde puedes verlos
+y descargarlos. El programa solo puede abrir los archivos que él mismo crea.
+
+Aún no está publicado.
+
+[Política de privacidad / Privacy policy](PRIVACY.md)

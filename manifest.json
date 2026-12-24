@@ -24,18 +24,18 @@
                      },
     "addons":  {
                    "AchievementHelper":  {
-                                             "version":  "4.0.1",
+                                             "version":  "4.1.0",
                                              "notes":  {
                                                            "enUS":  "Adds an Achievements tab to the Legacy Challenges window with custom achievements, organized as in Wrath of the Lich King: general, quests per zone, player vs. player, dungeons, raids, professions, reputation and world events",
                                                            "esES":  "Añade una pestaña Logros a la ventana de Desafíos de legado con logros personalizados, organizados como en Wrath of the Lich King: general, misiones por zona, jugador contra jugador, mazmorras, bandas, profesiones, reputación y eventos del mundo"
                                                        },
-                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-4.0.1/AchievementHelper-4.0.1.zip",
-                                             "sha256":  "6d8626c68883ec024968992d2421b40d71fa14c465784a2987ffd4c423f6e065",
+                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-4.1.0/AchievementHelper-4.1.0.zip",
+                                             "sha256":  "ff55a0d40275c94649e4b03ba5bc2bd5efd1fb13160d524d7e5116b08d22b5a8",
                                              "dependencies":  [
                                                                   "StatsHelper"
                                                               ],
                                              "dependencyVersions":  {
-                                                                        "StatsHelper":  "2.1.0"
+                                                                        "StatsHelper":  "2.2.0"
                                                                     }
                                          },
                    "AuctionHelper":  {
@@ -48,13 +48,13 @@
                                          "sha256":  "39107d4ce339772ee7d3bfa451a664a498732d01c2e4113425a0e59ec76c54f0"
                                      },
                    "BookHelper":  {
-                                      "version":  "4.4.0",
+                                      "version":  "4.5.0",
                                       "notes":  {
                                                     "enUS":  "Lists the library books on the world map: the ones you have turned in, the ones you carry and the ones still to find",
                                                     "esES":  "Lista los libros de biblioteca en el mapa del mundo: los que has entregado, los que llevas encima y los que te faltan por encontrar"
                                                 },
-                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/BookHelper-4.4.0/BookHelper-4.4.0.zip",
-                                      "sha256":  "0ddfc18d9c0c0d6f8d2a0a694107c7b4174dba49bb843c2de7663c0487720390"
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/BookHelper-4.5.0/BookHelper-4.5.0.zip",
+                                      "sha256":  "f11270d342b4972a052e42d2d89c0ad263fd29611cbb602ad24248fb700d0673"
                                   },
                    "CharacterHelper":  {
                                            "version":  "2.0.0",
@@ -147,13 +147,13 @@
                                             "sha256":  "700dc44bb732912b9bfccd5adc4aa1610f4db7ffb831edbd7d39f4d2c958f962"
                                         },
                    "RareHelper":  {
-                                      "version":  "6.0.1",
+                                      "version":  "6.1.0",
                                       "notes":  {
                                                     "enUS":  "Tracks the rare creatures of each zone on the world map and warns you when one is nearby",
                                                     "esES":  "Lleva el seguimiento de las criaturas raras de cada zona en el mapa del mundo y avisa cuando hay una cerca"
                                                 },
-                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/RareHelper-6.0.1/RareHelper-6.0.1.zip",
-                                      "sha256":  "3a4b75bd6596a0e154850b33919fa0731cd43841d76904f4cc4650a14141408f",
+                                      "url":  "https://github.com/rbenavidest/helper-addons/releases/download/RareHelper-6.1.0/RareHelper-6.1.0.zip",
+                                      "sha256":  "093247f8811019d58b97e9215b9568e50c25d024651ba2fc4e144a19282909ac",
                                       "dependencies":  [
                                                            "StatsHelper"
                                                        ],
@@ -171,13 +171,13 @@
                                           "sha256":  "936a11c256e2b85b1ddcc6e4d3bc02079d2909aed73b592575e07d45dbd600e1"
                                       },
                    "StatsHelper":  {
-                                       "version":  "2.1.0",
+                                       "version":  "2.2.0",
                                        "notes":  {
                                                      "enUS":  "Statistics tab in the Legacy window with the game\u0027s statistics and many more recorded by the addon",
                                                      "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
                                                  },
-                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.1.0/StatsHelper-2.1.0.zip",
-                                       "sha256":  "c29a0f32296b77e124d5a010e4eb5be8dad0ce2843d6875a3664539979a1d760"
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.2.0/StatsHelper-2.2.0.zip",
+                                       "sha256":  "5680a799c1b4dfaccf0af096bc9a510fb5e1cb690a143878d57e89262f738ec2"
                                    },
                    "TransmogHelper":  {
                                           "version":  "2.0.5",

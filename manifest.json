@@ -36,7 +36,22 @@
                                                               ],
                                              "dependencyVersions":  {
                                                                         "StatsHelper":  "2.3.0"
-                                                                    }
+                                                                    },
+                                             "beta":  {
+                                                          "version":  "4.2.0-beta.1",
+                                                          "notes":  {
+                                                                        "enUS":  "Adds an Achievements tab to the Legacy Challenges window with custom achievements, organized as in Wrath of the Lich King: general, quests per zone, player vs. player, dungeons, raids, professions, reputation and world events",
+                                                                        "esES":  "Añade una pestaña Logros a la ventana de Desafíos de legado con logros personalizados, organizados como en Wrath of the Lich King: general, misiones por zona, jugador contra jugador, mazmorras, bandas, profesiones, reputación y eventos del mundo"
+                                                                    },
+                                                          "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-4.2.0-beta.1/AchievementHelper-4.2.0-beta.1.zip",
+                                                          "sha256":  "aaf2e001305d3206d839c1f6140e9e03697ff0ca7ce7ffe6d0170408471239e3",
+                                                          "dependencies":  [
+                                                                               "StatsHelper"
+                                                                           ],
+                                                          "dependencyVersions":  {
+                                                                                     "StatsHelper":  "2.3.5-beta.1"
+                                                                                 }
+                                                      }
                                          },
                    "AuctionHelper":  {
                                          "version":  "3.2.2",
@@ -177,7 +192,16 @@
                                                      "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
                                                  },
                                        "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.3.4/StatsHelper-2.3.4.zip",
-                                       "sha256":  "18e984339d83657c1cf33f7bb24ed159e1d27b19a9e3797c73bce3fda7a4dc14"
+                                       "sha256":  "18e984339d83657c1cf33f7bb24ed159e1d27b19a9e3797c73bce3fda7a4dc14",
+                                       "beta":  {
+                                                    "version":  "2.3.5-beta.1",
+                                                    "notes":  {
+                                                                  "enUS":  "Statistics tab in the Legacy window with the game\u0027s statistics and many more recorded by the addon",
+                                                                  "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
+                                                              },
+                                                    "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.3.5-beta.1/StatsHelper-2.3.5-beta.1.zip",
+                                                    "sha256":  "a10ffc63165bd294d85618a07b100d3f03d8a2b9a4632c191dbc796efb6e4314"
+                                                }
                                    },
                    "TransmogHelper":  {
                                           "version":  "2.0.5",

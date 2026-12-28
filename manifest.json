@@ -194,13 +194,13 @@
                                        "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.3.4/StatsHelper-2.3.4.zip",
                                        "sha256":  "18e984339d83657c1cf33f7bb24ed159e1d27b19a9e3797c73bce3fda7a4dc14",
                                        "beta":  {
-                                                    "version":  "2.3.5-beta.1",
+                                                    "version":  "2.4.0-beta.2",
                                                     "notes":  {
                                                                   "enUS":  "Statistics tab in the Legacy window with the game\u0027s statistics and many more recorded by the addon",
                                                                   "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
                                                               },
-                                                    "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.3.5-beta.1/StatsHelper-2.3.5-beta.1.zip",
-                                                    "sha256":  "a10ffc63165bd294d85618a07b100d3f03d8a2b9a4632c191dbc796efb6e4314"
+                                                    "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.4.0-beta.2/StatsHelper-2.4.0-beta.2.zip",
+                                                    "sha256":  "b9fb4b10f5f3eb85fa5fba85dbd0f3f4ab92f70a01f66867f212836c11da6086"
                                                 }
                                    },
                    "TransmogHelper":  {

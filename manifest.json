@@ -24,18 +24,18 @@
                      },
     "addons":  {
                    "AchievementHelper":  {
-                                             "version":  "4.2.0",
+                                             "version":  "4.4.0",
                                              "notes":  {
                                                            "enUS":  "Adds an Achievements tab to the Legacy Challenges window with custom achievements, organized as in Wrath of the Lich King: general, quests per zone, player vs. player, dungeons, raids, professions, reputation and world events",
                                                            "esES":  "Añade una pestaña Logros a la ventana de Desafíos de legado con logros personalizados, organizados como en Wrath of the Lich King: general, misiones por zona, jugador contra jugador, mazmorras, bandas, profesiones, reputación y eventos del mundo"
                                                        },
-                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-4.2.0/AchievementHelper-4.2.0.zip",
-                                             "sha256":  "d6cfa01fc2b13d706c61b9c9da885f252cdbbcd602fc0464ba206450d9a593ab",
+                                             "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AchievementHelper-4.4.0/AchievementHelper-4.4.0.zip",
+                                             "sha256":  "f689eb3706e7246753b5f06a71ee9a51e263be9275f347cf1b3406f3200e5a95",
                                              "dependencies":  [
                                                                   "StatsHelper"
                                                               ],
                                              "dependencyVersions":  {
-                                                                        "StatsHelper":  "2.4.0"
+                                                                        "StatsHelper":  "2.5.0"
                                                                     }
                                          },
                    "AuctionHelper":  {
@@ -171,13 +171,13 @@
                                           "sha256":  "936a11c256e2b85b1ddcc6e4d3bc02079d2909aed73b592575e07d45dbd600e1"
                                       },
                    "StatsHelper":  {
-                                       "version":  "2.4.0",
+                                       "version":  "2.6.0",
                                        "notes":  {
                                                      "enUS":  "Statistics tab in the Legacy window with the game\u0027s statistics and many more recorded by the addon",
                                                      "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
                                                  },
-                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.4.0/StatsHelper-2.4.0.zip",
-                                       "sha256":  "791d6054e076a20660641a6b3289c90f1cde3d4d8a886ac39f988994a0d08c04"
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.6.0/StatsHelper-2.6.0.zip",
+                                       "sha256":  "5ee052022685b03f545c0d0585b95e97597930a81864bb9c656aa034037c607c"
                                    },
                    "TransmogHelper":  {
                                           "version":  "2.0.5",

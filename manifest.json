@@ -186,22 +186,13 @@
                                           "sha256":  "936a11c256e2b85b1ddcc6e4d3bc02079d2909aed73b592575e07d45dbd600e1"
                                       },
                    "StatsHelper":  {
-                                       "version":  "2.3.4",
+                                       "version":  "2.4.0",
                                        "notes":  {
                                                      "enUS":  "Statistics tab in the Legacy window with the game\u0027s statistics and many more recorded by the addon",
                                                      "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
                                                  },
-                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.3.4/StatsHelper-2.3.4.zip",
-                                       "sha256":  "18e984339d83657c1cf33f7bb24ed159e1d27b19a9e3797c73bce3fda7a4dc14",
-                                       "beta":  {
-                                                    "version":  "2.4.0-beta.2",
-                                                    "notes":  {
-                                                                  "enUS":  "Statistics tab in the Legacy window with the game\u0027s statistics and many more recorded by the addon",
-                                                                  "esES":  "Pestaña Estadísticas en la ventana de Legado con las estadísticas del juego y muchas más registradas por el addon"
-                                                              },
-                                                    "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.4.0-beta.2/StatsHelper-2.4.0-beta.2.zip",
-                                                    "sha256":  "b9fb4b10f5f3eb85fa5fba85dbd0f3f4ab92f70a01f66867f212836c11da6086"
-                                                }
+                                       "url":  "https://github.com/rbenavidest/helper-addons/releases/download/StatsHelper-2.4.0/StatsHelper-2.4.0.zip",
+                                       "sha256":  "791d6054e076a20660641a6b3289c90f1cde3d4d8a886ac39f988994a0d08c04"
                                    },
                    "TransmogHelper":  {
                                           "version":  "2.0.5",

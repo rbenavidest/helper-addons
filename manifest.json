@@ -40,13 +40,13 @@
                                          },
                    "AdventureHelper":  {
                                            "beta":  {
-                                                        "version":  "1.0.0-beta.12",
+                                                        "version":  "1.0.0-beta.13",
                                                         "notes":  {
                                                                       "enUS":  "Adventurer\u0027s Journal: suggested content, dungeons and raids with their bosses, abilities, loot, 3D models and quests, in the style of the Adventure Guide",
                                                                       "esES":  "Diario del aventurero: contenido sugerido, mazmorras y bandas con sus jefes, habilidades, botín, modelos 3D y misiones, al estilo de la Guía de aventuras"
                                                                   },
-                                                        "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AdventureHelper-1.0.0-beta.12/AdventureHelper-1.0.0-beta.12.zip",
-                                                        "sha256":  "6a980803c8282eba1c17ced74a7c2bee48602ea89f1192882f0839c789d77529"
+                                                        "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AdventureHelper-1.0.0-beta.13/AdventureHelper-1.0.0-beta.13.zip",
+                                                        "sha256":  "7afcd652dc8ec837fa4de3ba30b007ba7c180f9e1e6cfeb5edfeca2e2ab8782f"
                                                     }
                                        },
                    "AuctionHelper":  {
@@ -122,13 +122,13 @@
                                       "sha256":  "7ee67434e769cb2dcba98a4212e6cf072eccc56daad52563a160615fd408d98c"
                                   },
                    "InterfaceHelper":  {
-                                           "version":  "2.0.0",
+                                           "version":  "3.0.0",
                                            "notes":  {
-                                                         "enUS":  "Small tweaks to the default interface, such as replacing the shop button with a Social button, icons on quest log headers, an Arathi Basin victory estimate and the item level in item tooltips",
-                                                         "esES":  "Pequeños ajustes de la interfaz, como cambiar el botón de la tienda por uno Social, iconos en las secciones del registro de misiones, una estimación de victoria en la Cuenca de Arathi y el nivel de objeto en el tooltip de los objetos"
+                                                         "enUS":  "Small tweaks to the default interface, such as icons on quest log headers, an Arathi Basin victory estimate and the item level in item tooltips",
+                                                         "esES":  "Pequeños ajustes de la interfaz, como iconos en las secciones del registro de misiones, una estimación de victoria en la Cuenca de Arathi y el nivel de objeto en el tooltip de los objetos"
                                                      },
-                                           "url":  "https://github.com/rbenavidest/helper-addons/releases/download/InterfaceHelper-2.0.0/InterfaceHelper-2.0.0.zip",
-                                           "sha256":  "13d8a43b357bdf75e9c2177dfc4e10a8bdb133f96ca11a1990644e75738ad6d4"
+                                           "url":  "https://github.com/rbenavidest/helper-addons/releases/download/InterfaceHelper-3.0.0/InterfaceHelper-3.0.0.zip",
+                                           "sha256":  "a72537d3c8601b4c6898eda6d0a1bdec5a9ed9b80ecfa9dac82a80990057498f"
                                        },
                    "LootHelper":  {
                                       "version":  "1.0.4",

@@ -40,13 +40,13 @@
                                          },
                    "AdventureHelper":  {
                                            "beta":  {
-                                                        "version":  "1.0.0-beta.13",
+                                                        "version":  "1.0.0-beta.14",
                                                         "notes":  {
                                                                       "enUS":  "Adventurer\u0027s Journal: suggested content, dungeons and raids with their bosses, abilities, loot, 3D models and quests, in the style of the Adventure Guide",
                                                                       "esES":  "Diario del aventurero: contenido sugerido, mazmorras y bandas con sus jefes, habilidades, botín, modelos 3D y misiones, al estilo de la Guía de aventuras"
                                                                   },
-                                                        "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AdventureHelper-1.0.0-beta.13/AdventureHelper-1.0.0-beta.13.zip",
-                                                        "sha256":  "7afcd652dc8ec837fa4de3ba30b007ba7c180f9e1e6cfeb5edfeca2e2ab8782f"
+                                                        "url":  "https://github.com/rbenavidest/helper-addons/releases/download/AdventureHelper-1.0.0-beta.14/AdventureHelper-1.0.0-beta.14.zip",
+                                                        "sha256":  "0e9f50d26b71d7befaf32bda221be6a01fc28827dd5dcbdcb61c694db3eeef75"
                                                     }
                                        },
                    "AuctionHelper":  {
